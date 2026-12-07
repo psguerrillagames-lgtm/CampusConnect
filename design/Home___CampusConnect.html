@@ -1,0 +1,460 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atria Institute of Technology · CampusConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9f22ad0781e3c512===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F172A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#1E293B',
+        'on-primary-container': '#F8FAFC',
+        'atria-red': '#9E2A2B',
+        'on-atria-red': '#FFFFFF',
+        'atria-red-hover': '#7F1D1D',
+        'atria-red-soft': '#FEE2E2',
+        'on-atria-red-soft': '#7F1D1D',
+        'amber': '#F59E0B',
+        'on-amber': '#0F172A',
+        'amber-hover': '#D97706',
+        'amber-soft': '#FEF3C7',
+        'on-amber-soft': '#78350F',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#F8FAFC',
+        'on-surface': '#0F172A',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'surface-container-high': '#CBD5E1',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#E2E8F0',
+        'lost': '#DC2626',
+        'on-lost': '#FFFFFF',
+        'lost-container': '#FEE2E2',
+        'on-lost-container': '#991B1B',
+        'found': '#059669',
+        'on-found': '#1C1C1C',
+        'found-container': '#D1FAE5',
+        'on-found-container': '#065F46',
+        'claimed': '#475569',
+        'on-claimed': '#FFFFFF',
+        'claimed-container': '#E2E8F0',
+        'on-claimed-container': '#1E293B',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'page-enter': '400ms',
+        'card-hover': '200ms',
+        'filter-reveal': '220ms',
+        'button-tap': '150ms',
+        'navbar-blur': '200ms',
+      },
+      transitionDelay: {
+        'page-enter': '0ms',
+        'card-hover': '0ms',
+        'filter-reveal': '0ms',
+        'button-tap': '0ms',
+        'navbar-blur': '0ms',
+      },
+      transitionTimingFunction: {
+        'page-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'card-hover': 'cubic-bezier(0, 0, 0.2, 1)',
+        'filter-reveal': 'cubic-bezier(0, 0, 0.2, 1)',
+        'button-tap': 'cubic-bezier(0, 0, 0.2, 1)',
+        'navbar-blur': 'cubic-bezier(0, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --atria-primary: #0F172A;
+      --atria-accent: #F59E0B;
+      --atria-surface: #F8FAFC;
+      --atria-card: #FFFFFF;
+      --atria-border: #E2E8F0;
+      --atria-text: #0F172A;
+      --atria-muted: #475569;
+    }
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes pageEnter {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes staggerReveal {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-page-enter { animation: pageEnter 450ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .animate-stagger {
+      animation: staggerReveal 450ms cubic-bezier(0.16, 1, 0.3, 1) both;
+      animation-delay: calc(var(--stagger, 0) * 80ms);
+    }
+    .nav-scrolled {
+      box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.08);
+      background-color: rgba(248, 250, 252, 0.88);
+    }
+    /* Desktop-only custom cursor */
+    .custom-cursor-dot, .custom-cursor-ring {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 9999;
+      border-radius: 9999px;
+      transform: translate(-50%, -50%);
+      opacity: 0;
+      transition: opacity 200ms ease-out, width 220ms ease-out, height 220ms ease-out, border-color 220ms ease-out, background-color 220ms ease-out;
+    }
+    .custom-cursor-dot {
+      width: 6px;
+      height: 6px;
+      background-color: var(--atria-primary);
+    }
+    .custom-cursor-ring {
+      width: 28px;
+      height: 28px;
+      border: 1.5px solid rgba(15, 23, 42, 0.35);
+    }
+    .custom-cursor-ring.cursor-expanded {
+      width: 44px;
+      height: 44px;
+      border-color: var(--atria-accent);
+      background-color: rgba(245, 158, 11, 0.08);
+    }
+    @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+      .custom-cursor-dot, .custom-cursor-ring { display: none !important; }
+      .animate-page-enter, .animate-stagger { animation: none !important; opacity: 1 !important; transform: none !important; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <!-- CustomCursor (Desktop-only) -->
+  <div id="cursor-dot" class="custom-cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="custom-cursor-ring" aria-hidden="true"></div>
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <header id="top-nav" class="sticky top-0 z-40 bg-surface/95 backdrop-blur-md border-b border-outline-variant transition-colors duration-200 ease-out">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-[72px] flex items-center justify-between gap-gutter-md">
+        <a href="Home.html" class="cursor-target inline-flex items-center gap-gutter-sm min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber rounded-sm px-1">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXvhk0yA6ZV4Q5RJI9kcQswoED4A3OIOe9s_WTyNo9EhQ8BGBrapsUS_GO0hDt-bDzM5xmVcoAMXwthXlqb7A1kJ4EN_Mxi39TG7bVs82uifFWzbqV9bbtakw9ZwOWJEzRlhJYnZqHWlUnPauKP_IugS8eMgdEdVFqCyw9XytWGVAldiG3syF6922832_JxF9g0I49L9u9L9OuJkTm49a2F4-pFb9zz-wD_-d2J1sy-ldYAZ_4MehBcIP-" alt="Atria Institute of Technology Bengaluru logo" class="h-10 w-auto object-contain bg-surface-container-lowest rounded-sm px-1.5 py-0.5 border border-outline-variant shrink-0" data-stitch-original-src="b131ab3eae0c7cf0===../../uploads/screenshot-2026-12-07-181412-5a9b86.png">
+          <span class="hidden sm:inline-flex items-center gap-gutter-xs pl-gutter-xs border-l border-outline-variant">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">CampusConnect</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg relative">
+          <a href="Home.html" aria-current="page" class="cursor-target relative min-h-[44px] inline-flex items-center px-gutter-sm font-label text-label-lg text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber rounded-sm">
+            <span data-design-text-token="label-lg">Home</span>
+            <span class="absolute bottom-0 inset-x-0 h-0.5 bg-amber rounded-full transition-transform duration-200 ease-out"></span>
+          </a>
+          <a href="../dashboard/Dashboard.html" class="cursor-target relative min-h-[44px] inline-flex items-center px-gutter-sm font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber rounded-sm">
+            <span data-design-text-token="label-lg">Browse</span>
+          </a>
+          <a href="../report-form/ReportForm.html" class="cursor-target relative min-h-[44px] inline-flex items-center px-gutter-sm font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber rounded-sm">
+            <span data-design-text-token="label-lg">Report</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../report-form/ReportForm.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="cursor-target inline-flex items-center justify-center gap-1.5 min-h-[44px] px-gutter-sm md:px-gutter-lg rounded-md bg-atria-red text-on-atria-red shadow-md hover:bg-atria-red-hover hover:-translate-y-0.5 active:scale-[0.98] transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-2 shrink-0">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Report an item</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 animate-page-enter">
+      <!-- Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl pt-section pb-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="animate-stagger inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant" style="--stagger: 0;">
+              <span class="w-2 h-2 rounded-full bg-amber" aria-hidden="true"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">ASKB Campus · Anand Nagar, Bengaluru</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="animate-stagger font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" style="--stagger: 1;">
+              Lost something on campus? Let Atria help.
+            </h1>
+
+            <p data-design-text-token="body-lg" class="animate-stagger font-body text-body-lg text-on-surface-variant text-pretty max-w-prose" style="--stagger: 2;">
+              Report misplaced laptops, student IDs, lab notebooks, or keys across Atria Institute of Technology and coordinate safe handoffs through campus desks.
+            </p>
+
+            <div class="animate-stagger flex flex-wrap items-center gap-gutter-md pt-gutter-xs" style="--stagger: 3;">
+              <a href="../report-form/ReportForm.html" data-component-id="button-action" data-component-type="button" data-component-variant="primary" class="cursor-target inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg rounded-md bg-atria-red text-on-atria-red shadow-md hover:bg-atria-red-hover hover:-translate-y-0.5 active:scale-[0.98] transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_document</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Report an item</span>
+              </a>
+
+              <a href="../dashboard/Dashboard.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="cursor-target inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-amber hover:bg-surface-container-low hover:-translate-y-0.5 active:scale-[0.98] transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Browse reports</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="cursor-target relative rounded-lg overflow-hidden border border-outline-variant shadow-md bg-surface-container-low">
+              <img id="hero-parallax-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBd6ie7zTPIZm8v2DEA7cpEvBTCnxdh-bCvDA0KMOj_d83SQKe2woLKWlpkVJxMb8lcr0a8iB1ZHYatJQrXkXYx9_dYdreuyqn5T9g6_tCysHyTbxIHOx0uU1DPGARjvf4SHuY3FRz4hsFWdKntoVyppcxjjU_J563D-6mjw33m_kyQt6dgzbqOczGFFBI1U4g9ng5hceYUx3jgOLoNIC-MCYAuyE4cw1FUoRI6HbEahRgOZCMc1UFOGHJ0R4A" alt="Atria Institute of Technology campus courtyard and academic building" class="w-full aspect-[16/10] object-cover will-change-transform transition-transform duration-200 ease-out" data-stitch-original-src="511c5ab719d21159===../../images/hero_campus_student.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Three How It Works Cards -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-section border-t border-outline-variant">
+        <div class="max-w-2xl mb-gutter-xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">How it works</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant mt-gutter-xs">A straightforward process built for Atria students and faculty.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <article class="cursor-target bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg shadow-sm hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out flex flex-col gap-gutter-md">
+            <span class="w-11 h-11 rounded-md bg-surface-container-low text-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">post_add</span>
+            </span>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">1. Submit a report</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Share the item title, category, Atria building location, date, and your @atria.edu.in contact email.</p>
+          </article>
+
+          <article class="cursor-target bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg shadow-sm hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out flex flex-col gap-gutter-md">
+            <span class="w-11 h-11 rounded-md bg-amber-soft text-on-amber-soft flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">manage_search</span>
+            </span>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">2. Search campus listings</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Filter active reports by Lost, Found, or Returned status and category across all campus blocks.</p>
+          </article>
+
+          <article class="cursor-target bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg shadow-sm hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out flex flex-col gap-gutter-md">
+            <span class="w-11 h-11 rounded-md bg-found-container text-on-found-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">handshake</span>
+            </span>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">3. Verify and collect</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Contact the finder directly or collect verified belongings from the Student Welfare &amp; Security Desk.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Three Recent Report Cards -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl pb-section-lg pt-gutter-lg">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Recent campus reports</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-gutter-xs">Latest items reported across Atria Institute of Technology.</p>
+          </div>
+          <a href="../dashboard/Dashboard.html" class="cursor-target min-h-[44px] inline-flex items-center gap-1 font-label text-label-lg text-primary hover:text-amber-hover transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber rounded-sm px-2">
+            <span data-design-text-token="label-lg">Browse all reports</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+          <!-- Report 1 -->
+          <a href="../item-details/ItemDetails.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="cursor-target group flex flex-col h-full bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFBX4O_MaiSZoGQ-nwCyz9nnhDcdzoWweO_14ZQd8dYYTKg9jauysfvowK0S_MAhkcAgk_lqeh981u25mEyxbFSX2aqKu3rdC3vRPzIXYRGqV9jIjWUkNdMGBh7GJbDf7GWYjnQNvhGhdbvJ3NPMJdPyjN_Ge1e1rCszi7PQGHQ68_tcPbbOzynWB4p06RSGWhP3fIOO8FTaYkH9JzDdJqA3vDJoANwauFsds070JXCjkK8Ombtg" alt="Silver MacBook Air laptop on a library table" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200 ease-out" data-stitch-original-src="fce97a1a99dbd9a8===../../images/item_macbook.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-lost-container text-on-lost-container">
+                <span class="w-1.5 h-1.5 rounded-full bg-lost" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Lost</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Silver MacBook Air M2</h3>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-outline tabular-nums shrink-0">Today</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">Left in a navy felt sleeve near the 2nd floor reading tables.</p>
+              <footer class="mt-auto pt-gutter-sm border-t border-outline-variant flex items-center justify-between text-on-surface-variant">
+                <span class="inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Central Library</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary">View details →</span>
+              </footer>
+            </div>
+          </a>
+
+          <!-- Report 2 -->
+          <a href="../item-details/ItemDetails.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="cursor-target group flex flex-col h-full bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_C8qeRU3-3_Zxy6ZIRNmxzBmGgrXemLMddgaOCqKX3LE5GPbPN1wQiVHG9rqZEcaize5S4Y17S6AjBSVJNGCY8bor-_NiJDtYCpUN0ZELepCukwLhg4zYUTESI97aFtHTHL5ogd3FJ-G1-QxyXUG9tokuX3MEArbxEL8sM8gDwdXTLvE038pwXj61geOGJLstXMzNunAPOkUiLIY9mS7B2D5_E5CueeSlQKx5phdkCJftZd1dh-HX8u4" alt="Matte black wireless headphones" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200 ease-out" data-stitch-original-src="666e001dd3a2a5de===../../images/item_headphones.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-found-container text-on-found-container">
+                <span class="w-1.5 h-1.5 rounded-full bg-found" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Found</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sony WH-1000XM5</h3>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-outline tabular-nums shrink-0">Today</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">Found outside ASKB Auditorium after the afternoon seminar.</p>
+              <footer class="mt-auto pt-gutter-sm border-t border-outline-variant flex items-center justify-between text-on-surface-variant">
+                <span class="inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">ASKB Auditorium</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary">View details →</span>
+              </footer>
+            </div>
+          </a>
+
+          <!-- Report 3 -->
+          <a href="../item-details/ItemDetails.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="cursor-target group flex flex-col h-full bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB139kBAjZwNuBgy-Vs8upZGiBcDANxoIrc0E9RTqE8zYDXO4kG3AjLyyjmJukhoC0YxSwFdtGhv9sVHsDmQNAk3PmmDJd7i2yYWJlYCe86fjOHXGFD1ldLl6KnfvB3oWFcrCZwKhSs2zMn-b82wCyNIu_4PitOtESKrB2FjgxH30vQdw8k1CMW7Jy3n99P1Dp1uZTzN-RrDdtqn5WY8kFrky9LUem2cAlwILbABXCuny0yvZJc4A" alt="Lanyard with keys and student ID" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200 ease-out" data-stitch-original-src="ec79362ef1697f60===../../images/item_keys_id.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-found-container text-on-found-container">
+                <span class="w-1.5 h-1.5 rounded-full bg-found" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Found</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Two-Wheeler Keys &amp; ID</h3>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-outline tabular-nums shrink-0">Yesterday</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">Navy lanyard with bike key and student ID handed in at the counter.</p>
+              <footer class="mt-auto pt-gutter-sm border-t border-outline-variant flex items-center justify-between text-on-surface-variant">
+                <span class="inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Main Canteen</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary">View details →</span>
+              </footer>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-lowest py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-on-surface-variant">
+        <p data-design-text-token="body-md" class="font-body text-body-md">Atria Institute of Technology · CampusConnect · Anand Nagar, Bengaluru</p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../dashboard/Dashboard.html" class="font-label text-label-md hover:text-on-surface">Browse Reports</a>
+          <a href="../report-form/ReportForm.html" class="font-label text-label-md hover:text-on-surface">Report an Item</a>
+          <a href="../mobile/MobileFeed.html" class="font-label text-label-md hover:text-on-surface">Mobile View</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const nav = document.getElementById('top-nav');
+      const heroImg = document.getElementById('hero-parallax-img');
+
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 10) nav.classList.add('nav-scrolled');
+        else nav.classList.remove('nav-scrolled');
+        if (!reduced && heroImg) {
+          const offset = Math.min(24, window.scrollY * 0.06);
+          heroImg.style.transform = 'translateY(' + offset + 'px) scale(1.02)';
+        }
+      }, { passive: true });
+
+      // Desktop-only CustomCursor
+      const isTouch = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+      if (!reduced && !isTouch) {
+        const dot = document.getElementById('cursor-dot');
+        const ring = document.getElementById('cursor-ring');
+        let mx = 0, my = 0, rx = 0, ry = 0, active = false;
+
+        window.addEventListener('mousemove', (e) => {
+          mx = e.clientX;
+          my = e.clientY;
+          if (!active) {
+            active = true;
+            rx = mx;
+            ry = my;
+            dot.style.opacity = '1';
+            ring.style.opacity = '1';
+          }
+          dot.style.left = mx + 'px';
+          dot.style.top = my + 'px';
+        });
+
+        function follow() {
+          rx += (mx - rx) * 0.16;
+          ry += (my - ry) * 0.16;
+          ring.style.left = rx + 'px';
+          ring.style.top = ry + 'px';
+          requestAnimationFrame(follow);
+        }
+        requestAnimationFrame(follow);
+
+        document.querySelectorAll('.cursor-target, a, button, input').forEach((el) => {
+          el.addEventListener('mouseenter', () => ring.classList.add('cursor-expanded'));
+          el.addEventListener('mouseleave', () => ring.classList.remove('cursor-expanded'));
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

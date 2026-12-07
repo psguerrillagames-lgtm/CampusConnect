@@ -1,0 +1,500 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Reports — Atria Institute of Technology · CampusConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F172A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#1E293B',
+        'on-primary-container': '#F8FAFC',
+        'atria-red': '#9E2A2B',
+        'on-atria-red': '#FFFFFF',
+        'atria-red-hover': '#7F1D1D',
+        'atria-red-soft': '#FEE2E2',
+        'on-atria-red-soft': '#7F1D1D',
+        'amber': '#F59E0B',
+        'on-amber': '#0F172A',
+        'amber-hover': '#D97706',
+        'amber-soft': '#FEF3C7',
+        'on-amber-soft': '#78350F',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#F8FAFC',
+        'on-surface': '#0F172A',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'surface-container-high': '#CBD5E1',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#E2E8F0',
+        'lost': '#DC2626',
+        'on-lost': '#FFFFFF',
+        'lost-container': '#FEE2E2',
+        'on-lost-container': '#991B1B',
+        'found': '#059669',
+        'on-found': '#1C1C1C',
+        'found-container': '#D1FAE5',
+        'on-found-container': '#065F46',
+        'claimed': '#475569',
+        'on-claimed': '#FFFFFF',
+        'claimed-container': '#E2E8F0',
+        'on-claimed-container': '#1E293B',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'page-enter': '400ms',
+        'card-hover': '200ms',
+        'filter-reveal': '220ms',
+        'button-tap': '150ms',
+        'navbar-blur': '200ms',
+      },
+      transitionDelay: {
+        'page-enter': '0ms',
+        'card-hover': '0ms',
+        'filter-reveal': '0ms',
+        'button-tap': '0ms',
+        'navbar-blur': '0ms',
+      },
+      transitionTimingFunction: {
+        'page-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'card-hover': 'cubic-bezier(0, 0, 0.2, 1)',
+        'filter-reveal': 'cubic-bezier(0, 0, 0.2, 1)',
+        'button-tap': 'cubic-bezier(0, 0, 0.2, 1)',
+        'navbar-blur': 'cubic-bezier(0, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --atria-primary: #0F172A;
+      --atria-accent: #F59E0B;
+      --atria-surface: #F8FAFC;
+    }
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes pageEnter {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cardFilterIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-page-enter { animation: pageEnter 420ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .card-reveal { animation: cardFilterIn 240ms ease-out both; }
+    .search-expand { transition: max-width 240ms ease-out, box-shadow 220ms ease-out; }
+    .search-expand:focus-within { max-width: 34rem; box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.22); }
+    /* Desktop-only CustomCursor */
+    .custom-cursor-dot, .custom-cursor-ring {
+      position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999; border-radius: 9999px;
+      transform: translate(-50%, -50%); opacity: 0;
+      transition: opacity 200ms ease-out, width 220ms ease-out, height 220ms ease-out, border-color 220ms ease-out, background-color 220ms ease-out;
+    }
+    .custom-cursor-dot { width: 6px; height: 6px; background-color: var(--atria-primary); }
+    .custom-cursor-ring { width: 28px; height: 28px; border: 1.5px solid rgba(15, 23, 42, 0.35); }
+    .custom-cursor-ring.cursor-expanded { width: 44px; height: 44px; border-color: var(--atria-accent); background-color: rgba(245, 158, 11, 0.08); }
+    @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+      .custom-cursor-dot, .custom-cursor-ring { display: none !important; }
+      .animate-page-enter, .card-reveal { animation: none !important; opacity: 1 !important; transform: none !important; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div id="cursor-dot" class="custom-cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="custom-cursor-ring" aria-hidden="true"></div>
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Navbar -->
+    <header id="top-nav" class="sticky top-0 z-40 bg-surface/95 backdrop-blur-md border-b border-outline-variant transition-shadow duration-200 ease-out">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-[72px] flex items-center justify-between gap-gutter-md">
+        <a href="../home/Home.html" class="cursor-target inline-flex items-center gap-gutter-sm min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber rounded-sm px-1">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEquGx2qLVX_Dsu29TuJu8dy21xwuLxIDYjP81nLt81OIRiYssnlA9_MLWjYqZAt1FDwNuA9-h6s5bLkRvzLHWsXfsPlrwgfBJfj3WQ0egmY3WWBMujrJrUnMGdcjwoiqwIhZibz-l6WB1UCBShzPlUQ16HxOSJ_bhTVdwRSGTWeqB3wC97jsKbeUeVAc6l2x27w4zA4e3eYTylMc0YmkOuivOUyJtiD-pzmkfXN09bwShw6w7T1C2rx0T" alt="Atria Institute of Technology Bengaluru logo" class="h-10 w-auto object-contain bg-surface-container-lowest rounded-sm px-1.5 py-0.5 border border-outline-variant shrink-0">
+          <span class="hidden sm:inline-flex items-center gap-gutter-xs pl-gutter-xs border-l border-outline-variant">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">CampusConnect</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg relative">
+          <a href="../home/Home.html" class="cursor-target relative min-h-[44px] inline-flex items-center px-gutter-sm font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber rounded-sm">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="Dashboard.html" aria-current="page" class="cursor-target relative min-h-[44px] inline-flex items-center px-gutter-sm font-label text-label-lg text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber rounded-sm">
+            <span data-design-text-token="label-lg">Browse</span>
+            <span class="absolute bottom-0 inset-x-0 h-0.5 bg-amber rounded-full"></span>
+          </a>
+          <a href="../report-form/ReportForm.html" class="cursor-target relative min-h-[44px] inline-flex items-center px-gutter-sm font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber rounded-sm">
+            <span data-design-text-token="label-lg">Report</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../report-form/ReportForm.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="cursor-target inline-flex items-center justify-center gap-1.5 min-h-[44px] px-gutter-sm md:px-gutter-lg rounded-md bg-atria-red text-on-atria-red shadow-md hover:bg-atria-red-hover hover:-translate-y-0.5 active:scale-[0.98] transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-2 shrink-0">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Report an item</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 animate-page-enter">
+      <!-- Page Header -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl pt-gutter-xl pb-gutter-lg">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Browse Campus Reports</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-gutter-xs">Search by item, building, or press <kbd class="px-1.5 py-0.5 rounded-sm bg-surface-container-low border border-outline-variant font-label text-label-md">/</kbd> to jump to search.</p>
+      </section>
+
+      <!-- SearchFilter Bar -->
+      <section class="sticky top-[72px] z-30 bg-surface/95 backdrop-blur-md border-y border-outline-variant py-gutter-md">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-gutter-md">
+          <!-- Search with focus expansion -->
+          <label class="cursor-target search-expand relative flex-1 max-w-md rounded-md">
+            <span class="sr-only">Search reports</span>
+            <span class="material-symbols-outlined absolute left-gutter-md top-3 text-outline text-[20px]" aria-hidden="true">search</span>
+            <input id="feed-search" type="search" placeholder="Search MacBook, keys, library, canteen..." class="w-full min-h-[44px] pl-11 pr-gutter-md rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md focus:border-amber focus:ring-0 focus:outline-none">
+          </label>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <!-- Status Pills: All / Lost / Found / Returned -->
+            <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter by status">
+              <button type="button" data-filter="all" class="cursor-target filter-pill min-h-[44px] px-gutter-md rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">All</button>
+              <button type="button" data-filter="lost" class="cursor-target filter-pill min-h-[44px] px-gutter-md rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">Lost</button>
+              <button type="button" data-filter="found" class="cursor-target filter-pill min-h-[44px] px-gutter-md rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">Found</button>
+              <button type="button" data-filter="returned" class="cursor-target filter-pill min-h-[44px] px-gutter-md rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">Returned</button>
+            </div>
+
+            <!-- Category Select -->
+            <label class="sr-only" for="category-filter">Filter by category</label>
+            <select id="category-filter" class="cursor-target min-h-[44px] pl-gutter-md pr-8 rounded-md bg-surface-container-lowest border border-outline-variant font-label text-label-md text-on-surface focus:border-amber focus:ring-2 focus:ring-amber/30 focus:outline-none">
+              <option value="all">All Categories</option>
+              <option value="electronics">Electronics</option>
+              <option value="id-keys">ID &amp; Keys</option>
+              <option value="bags-bottles">Bags &amp; Bottles</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Responsive Report Cards Grid -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl">
+        <div id="feed-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl items-stretch">
+
+          <!-- Item 1: Lost -->
+          <a href="../item-details/ItemDetails.html" data-status="lost" data-category="electronics" class="cursor-target feed-card card-reveal group flex flex-col h-full bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFBX4O_MaiSZoGQ-nwCyz9nnhDcdzoWweO_14ZQd8dYYTKg9jauysfvowK0S_MAhkcAgk_lqeh981u25mEyxbFSX2aqKu3rdC3vRPzIXYRGqV9jIjWUkNdMGBh7GJbDf7GWYjnQNvhGhdbvJ3NPMJdPyjN_Ge1e1rCszi7PQGHQ68_tcPbbOzynWB4p06RSGWhP3fIOO8FTaYkH9JzDdJqA3vDJoANwauFsds070JXCjkK8Ombtg" alt="Silver MacBook Air M2" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200 ease-out">
+              <span class="status-badge absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-lost-container text-on-lost-container transition-transform duration-200 ease-out">
+                <span class="w-1.5 h-1.5 rounded-full bg-lost" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Lost</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Silver MacBook Air M2</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-outline tabular-nums shrink-0">Today</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">Left in a navy felt sleeve near the 2nd floor reading tables.</p>
+              <footer class="mt-auto pt-gutter-sm border-t border-outline-variant flex items-center justify-between text-on-surface-variant">
+                <span class="inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Central Library</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary">View details →</span>
+              </footer>
+            </div>
+          </a>
+
+          <!-- Item 2: Found -->
+          <a href="../item-details/ItemDetails.html" data-status="found" data-category="electronics" class="cursor-target feed-card card-reveal group flex flex-col h-full bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXlXc8l0Lca6EPJ9uK2KlCDsyD1BusWwSdJUCl15HyHKMsSv8ARGUTojbAWBfHtJVn72KU4PRDpDESJnNMI2M2KgEeZdAd8iyFASEsU1pkGJ_kuZ9zxbOxA-UYPBNOIraf0Z04EWeWwozyQK3lKSd2Qr3gWRBpyMvvpU9hRQ2ytkarB43j4F18_Ho_BjZgf1zFKH5L4mTtxCk6JDQdL2Fueo2KTQzWvwWQIJ0E-fyQebdkcORYyU1dnGQ" alt="Sony WH-1000XM5 headphones" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200 ease-out">
+              <span class="status-badge absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-found-container text-on-found-container transition-transform duration-200 ease-out">
+                <span class="w-1.5 h-1.5 rounded-full bg-found" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Found</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sony WH-1000XM5</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-outline tabular-nums shrink-0">Today</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">Found outside ASKB Auditorium after the afternoon seminar.</p>
+              <footer class="mt-auto pt-gutter-sm border-t border-outline-variant flex items-center justify-between text-on-surface-variant">
+                <span class="inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">ASKB Auditorium</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary">View details →</span>
+              </footer>
+            </div>
+          </a>
+
+          <!-- Item 3: Found -->
+          <a href="../item-details/ItemDetails.html" data-status="found" data-category="id-keys" class="cursor-target feed-card card-reveal group flex flex-col h-full bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB139kBAjZwNuBgy-Vs8upZGiBcDANxoIrc0E9RTqE8zYDXO4kG3AjLyyjmJukhoC0YxSwFdtGhv9sVHsDmQNAk3PmmDJd7i2yYWJlYCe86fjOHXGFD1ldLl6KnfvB3oWFcrCZwKhSs2zMn-b82wCyNIu_4PitOtESKrB2FjgxH30vQdw8k1CMW7Jy3n99P1Dp1uZTzN-RrDdtqn5WY8kFrky9LUem2cAlwILbABXCuny0yvZJc4A" alt="Two-wheeler keys and student ID" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200 ease-out">
+              <span class="status-badge absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-found-container text-on-found-container transition-transform duration-200 ease-out">
+                <span class="w-1.5 h-1.5 rounded-full bg-found" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Found</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Two-Wheeler Keys &amp; ID</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-outline tabular-nums shrink-0">Yesterday</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">Navy lanyard with bike key and student ID handed in at counter.</p>
+              <footer class="mt-auto pt-gutter-sm border-t border-outline-variant flex items-center justify-between text-on-surface-variant">
+                <span class="inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Main Canteen</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary">View details →</span>
+              </footer>
+            </div>
+          </a>
+
+          <!-- Item 4: Lost -->
+          <a href="../item-details/ItemDetails.html" data-status="lost" data-category="bags-bottles" class="cursor-target feed-card card-reveal group flex flex-col h-full bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBj-G2aD3lSazaNUvyLKnUFW4incP_C7AUfVLCgT0dhIzRtlFjIfbr9nIUgiRw23JZTEGYD1wgFUdX-EZ1gwQRexfHDTtlAdM8I7O3Y7HJXP8szA-5QFBs0JqNFygfUWNkQdBmMs7yur0mx0wx83kN3SGKWIefXy9qv4RRcKrpTPXnAt_pEb9W-KXq1Ba6yScTwzcEjJfnQSNPN1Pv9J5uSLSXLRe_rcWzZdKSCw-io7_uOa4ikTNb3" alt="Navy canvas backpack" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200 ease-out">
+              <span class="status-badge absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-lost-container text-on-lost-container transition-transform duration-200 ease-out">
+                <span class="w-1.5 h-1.5 rounded-full bg-lost" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Lost</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Navy Canvas Backpack</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-outline tabular-nums shrink-0">2d ago</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">Contains engineering mathematics notebook and scientific calculator.</p>
+              <footer class="mt-auto pt-gutter-sm border-t border-outline-variant flex items-center justify-between text-on-surface-variant">
+                <span class="inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">CSE Block, Room 304</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary">View details →</span>
+              </footer>
+            </div>
+          </a>
+
+          <!-- Item 5: Found -->
+          <a href="../item-details/ItemDetails.html" data-status="found" data-category="bags-bottles" class="cursor-target feed-card card-reveal group flex flex-col h-full bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGOz-8Z5EcZcPtStO_n7Qd4_X23GFYWh9STpdCcRmL5t0AJm0JWAFYKCqV2ENOQ-PvXjyQF6IHkVAplwWynMOYOYURNHism3BPqmuchw21teAp5WL3-3ecawd8MrW-RdvDjNXt5j00vrg1el6vkrg8Ry56xPXEQ7SICncdu1DoQlArvP6ASL4lwi7zB7akoJ4mym1mkp1hfdn9JR4o10YHnPRNpGu158GlIrlV9tgyrxM9w4E" alt="Amber insulated water bottle" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200 ease-out">
+              <span class="status-badge absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-found-container text-on-found-container transition-transform duration-200 ease-out">
+                <span class="w-1.5 h-1.5 rounded-full bg-found" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Found</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Amber Steel Water Bottle</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-outline tabular-nums shrink-0">2d ago</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">Left near the front row bench after morning lecture. Held at desk.</p>
+              <footer class="mt-auto pt-gutter-sm border-t border-outline-variant flex items-center justify-between text-on-surface-variant">
+                <span class="inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">ECE Seminar Hall</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary">View details →</span>
+              </footer>
+            </div>
+          </a>
+
+          <!-- Item 6: Returned -->
+          <a href="../item-details/ItemDetails.html" data-status="returned" data-category="electronics" class="cursor-target feed-card card-reveal group flex flex-col h-full bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm opacity-85 hover:-translate-y-1 hover:shadow-md transition-transform duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden flex items-center justify-center">
+              <span class="material-symbols-outlined text-[48px] text-outline" aria-hidden="true">calculate</span>
+              <span class="status-badge absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-claimed-container text-on-claimed-container transition-transform duration-200 ease-out">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Returned</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Casio fx-991EX Calculator</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-outline tabular-nums shrink-0">3d ago</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">Returned to owner after verification at the Mechanical Block desk.</p>
+              <footer class="mt-auto pt-gutter-sm border-t border-outline-variant flex items-center justify-between text-on-surface-variant">
+                <span class="inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Mechanical Block</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-outline">Returned</span>
+              </footer>
+            </div>
+          </a>
+        </div>
+
+        <!-- EmptyState Component -->
+        <div id="empty-state" class="hidden flex-col items-center justify-center text-center py-section bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl">
+          <span class="w-12 h-12 rounded-full bg-surface-container-low text-outline flex items-center justify-center mb-gutter-md">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">search_off</span>
+          </span>
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">No matching reports</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-gutter-xs max-w-md">Try clearing your search or switching category filters, or post a new report for this item.</p>
+          <button id="clear-filters-btn" type="button" class="mt-gutter-lg min-h-[44px] px-gutter-lg rounded-md bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container">Reset filters</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const pills = document.querySelectorAll('.filter-pill');
+      const cards = document.querySelectorAll('.feed-card');
+      const searchInput = document.getElementById('feed-search');
+      const catSelect = document.getElementById('category-filter');
+      const emptyState = document.getElementById('empty-state');
+      const clearBtn = document.getElementById('clear-filters-btn');
+      let activeStatus = 'all';
+
+      function applyFilters() {
+        const q = (searchInput.value || '').toLowerCase().trim();
+        const cat = catSelect.value;
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const matchesStatus = activeStatus === 'all' || card.dataset.status === activeStatus;
+          const matchesCat = cat === 'all' || card.dataset.category === cat;
+          const matchesQuery = !q || card.textContent.toLowerCase().includes(q);
+          if (matchesStatus && matchesCat && matchesQuery) {
+            card.style.display = '';
+            card.classList.remove('card-reveal');
+            void card.offsetWidth;
+            card.classList.add('card-reveal');
+            visibleCount++;
+          } else {
+            card.style.display = 'none';
+          }
+        });
+
+        if (visibleCount === 0) {
+          emptyState.classList.remove('hidden');
+          emptyState.classList.add('flex');
+        } else {
+          emptyState.classList.add('hidden');
+          emptyState.classList.remove('flex');
+        }
+      }
+
+      pills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          activeStatus = pill.dataset.filter;
+          pills.forEach((p) => {
+            p.classList.remove('bg-primary', 'text-on-primary');
+            p.classList.add('bg-surface-container-lowest', 'border', 'border-outline-variant', 'text-on-surface-variant');
+          });
+          pill.classList.add('bg-primary', 'text-on-primary');
+          pill.classList.remove('bg-surface-container-lowest', 'border', 'border-outline-variant', 'text-on-surface-variant');
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+      catSelect.addEventListener('change', applyFilters);
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        catSelect.value = 'all';
+        pills[0].click();
+      });
+
+      // "/" keyboard shortcut for search
+      window.addEventListener('keydown', (e) => {
+        if (e.key === '/' && document.activeElement !== searchInput && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) {
+          e.preventDefault();
+          searchInput.focus();
+        }
+      });
+
+      // Desktop-only CustomCursor
+      const isTouch = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+      if (!reduced && !isTouch) {
+        const dot = document.getElementById('cursor-dot');
+        const ring = document.getElementById('cursor-ring');
+        let mx = 0, my = 0, rx = 0, ry = 0, active = false;
+        window.addEventListener('mousemove', (e) => {
+          mx = e.clientX; my = e.clientY;
+          if (!active) { active = true; rx = mx; ry = my; dot.style.opacity = '1'; ring.style.opacity = '1'; }
+          dot.style.left = mx + 'px'; dot.style.top = my + 'px';
+        });
+        function follow() {
+          rx += (mx - rx) * 0.16; ry += (my - ry) * 0.16;
+          ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+          requestAnimationFrame(follow);
+        }
+        requestAnimationFrame(follow);
+        document.querySelectorAll('.cursor-target, a, button, input, select').forEach((el) => {
+          el.addEventListener('mouseenter', () => ring.classList.add('cursor-expanded'));
+          el.addEventListener('mouseleave', () => ring.classList.remove('cursor-expanded'));
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
