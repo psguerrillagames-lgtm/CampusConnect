@@ -9,7 +9,7 @@ export function Footer({ onNavigate }: FooterProps) {
     <footer className="border-t border-outline-variant bg-surface-container-lowest py-gutter-xl">
       <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-on-surface-variant">
         <p className="font-body text-[15px] leading-[23px]">
-          Atria Institute of Technology · CampusConnect · Anand Nagar, Bengaluru
+          Atria Institute of Technology · CampusConnect · Hebbal, Bengaluru
         </p>
         <div className="flex items-center gap-gutter-lg">
           <button

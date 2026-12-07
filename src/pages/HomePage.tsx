@@ -40,7 +40,7 @@ export function HomePage({ items, onNavigate, onSelectItem }: HomePageProps) {
                 location_on
               </span>
               <span className="font-label text-[13px] leading-[18px] font-semibold text-on-surface-variant">
-                ASKB Campus · Anand Nagar, Bengaluru
+                Atria Institute of Technology · Hebbal, Bengaluru
               </span>
             </div>
 
