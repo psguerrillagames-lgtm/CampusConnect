@@ -1,0 +1,6 @@
+{
+  "name": "Atria CampusConnect",
+  "description": "Campus lost and found portal for Atria Institute of Technology, Bengaluru. Report misplaced items, browse campus listings, and coordinate safe handoffs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
