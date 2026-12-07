@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0F172A;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #1E293B;
+  --color-on-primary-container: #F8FAFC;
+
+  --color-atria-red: #9E2A2B;
+  --color-on-atria-red: #FFFFFF;
+  --color-atria-red-hover: #7F1D1D;
+  --color-atria-red-soft: #FEE2E2;
+  --color-on-atria-red-soft: #7F1D1D;
+
+  --color-amber: #F59E0B;
+  --color-on-amber: #0F172A;
+  --color-amber-hover: #D97706;
+  --color-amber-soft: #FEF3C7;
+  --color-on-amber-soft: #78350F;
+
+  --color-background: #F8FAFC;
+  --color-on-background: #0F172A;
+  --color-surface: #F8FAFC;
+  --color-on-surface: #0F172A;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F1F5F9;
+  --color-surface-container: #E2E8F0;
+  --color-surface-container-high: #CBD5E1;
+  --color-on-surface-variant: #475569;
+  --color-outline: #64748B;
+  --color-outline-variant: #E2E8F0;
+
+  --color-lost: #DC2626;
+  --color-on-lost: #FFFFFF;
+  --color-lost-container: #FEE2E2;
+  --color-on-lost-container: #991B1B;
+
+  --color-found: #059669;
+  --color-on-found: #1C1C1C;
+  --color-found-container: #D1FAE5;
+  --color-on-found-container: #065F46;
+
+  --color-claimed: #475569;
+  --color-on-claimed: #FFFFFF;
+  --color-claimed-container: #E2E8F0;
+  --color-on-claimed-container: #1E293B;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-success: #059669;
+  --color-on-success: #1C1C1C;
+  --color-success-container: #D1FAE5;
+  --color-on-success-container: #065F46;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "DM Sans", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-label: "DM Sans", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-section-lg: 64px;
+}
+
+:root {
+  --atria-primary: #0F172A;
+  --atria-accent: #F59E0B;
+  --atria-surface: #F8FAFC;
+  --atria-card: #FFFFFF;
+  --atria-border: #E2E8F0;
+  --atria-text: #0F172A;
+  --atria-muted: #475569;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes staggerReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cardFilterIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-enter {
+  animation: pageEnter 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-stagger {
+  animation: staggerReveal 450ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(var(--stagger, 0) * 80ms);
+}
+
+.card-reveal {
+  animation: cardFilterIn 240ms ease-out both;
+}
+
+.animate-error-in {
+  animation: fadeSlideIn 200ms ease-out both;
+}
+
+.nav-scrolled {
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.08);
+  background-color: rgba(248, 250, 252, 0.9);
+}
+
+.search-expand {
+  transition: max-width 240ms ease-out, box-shadow 220ms ease-out;
+}
+
+.search-expand:focus-within {
+  max-width: 34rem;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-page-enter,
+  .animate-stagger,
+  .card-reveal,
+  .animate-error-in {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
